@@ -1,7 +1,7 @@
 # Runtime dependencies for CoHost (Python 3.12).
 # Only direct dependencies are pinned; pip resolves the rest.
 # Regenerate a fully locked file with:  pip-compile requirements.txt -o requirements.lock
-Django==5.2.19
+Django==5.2.20
 dj-database-url==3.1.2
 django-ratelimit==4.1.0
 gunicorn==26.0.0
@@ -10,7 +10,7 @@ psycopg2-binary==2.9.13
 python-dotenv==1.2.4
 redis==5.2.1            # required by django.core.cache.backends.redis
 requests==2.34.2
-selenium==4.52.0
+selenium==4.54.0
 sentry-sdk==2.75.0
 webdriver-manager==4.1.2
 whitenoise==6.12.0
